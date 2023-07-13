@@ -4,6 +4,6 @@
 ***
 ##Backend
 * Asp.net
-
-
- df
+  > Librerìas destacadas
+  > Entity Framework
+  > Identity Framwork
