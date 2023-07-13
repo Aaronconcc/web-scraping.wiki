@@ -1,0 +1,5 @@
+| Id        | Historia                                                                                                                          | 
+|-----------|-----------------------------------------------------------------------------------------------------------------------------------|
+| H1        | Como usuario requiero poder iniciar sesión en la plaforma para poder visualizar y buscar la información necesaria para el negocio.|                                        
+| H2        | Como usuario requiero visualizar un buscador de empresas para buscar el total de empleos de la empresa capturada.                 |                                                                                                                    
+| H3        | Como usario requiero visualizar el historial de las busquedas realizadas para llevar un control de las mismas.                    |                     
