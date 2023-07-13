@@ -4,6 +4,6 @@
 ***
 ##Backend
 * Asp.net
-  > Librerìas destacadas
+  > Frameworks: 
   > Entity Framework, 
   > Identity Framwork
