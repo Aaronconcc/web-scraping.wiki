@@ -4,6 +4,7 @@
 ***
 ## Backend
 * Asp.net
-  > Frameworks: 
+  > Frameworks y librerìas: 
   > Entity Framework, 
   > Identity Framework
+> JWTBearer 
